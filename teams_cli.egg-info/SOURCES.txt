@@ -1,0 +1,15 @@
+pyproject.toml
+teams_cli/__init__.py
+teams_cli/__main__.py
+teams_cli/auth.py
+teams_cli/cli.py
+teams_cli/graph.py
+teams_cli/models.py
+teams_cli/store.py
+teams_cli/tui.py
+teams_cli.egg-info/PKG-INFO
+teams_cli.egg-info/SOURCES.txt
+teams_cli.egg-info/dependency_links.txt
+teams_cli.egg-info/entry_points.txt
+teams_cli.egg-info/requires.txt
+teams_cli.egg-info/top_level.txt

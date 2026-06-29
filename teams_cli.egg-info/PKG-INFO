@@ -1,0 +1,9 @@
+Metadata-Version: 2.4
+Name: teams-cli
+Version: 0.1.0
+Summary: Minimal Microsoft Teams CLI
+Requires-Python: >=3.9
+Requires-Dist: click>=8
+Requires-Dist: rich>=13
+Requires-Dist: prompt-toolkit>=3
+Requires-Dist: platformdirs>=3

@@ -1,0 +1,4 @@
+click>=8
+rich>=13
+prompt-toolkit>=3
+platformdirs>=3

@@ -1,0 +1,2 @@
+[console_scripts]
+teams = teams_cli.cli:main
